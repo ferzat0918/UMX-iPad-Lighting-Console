@@ -1,0 +1,9 @@
+// Only non-secret defaults belong in build settings. Credentials go in the app.
+UMX_CONSOLE_HOST = 127.0.0.1
+UMX_GATEWAY_HOST =
+UMX_FALLBACK_SUBNET =
+
+// The site can opt in to either bundled resource in an untracked override.
+CONSOLE_EXCLUDED_RESOURCES = HomeAssistantLocal.plist HallModel.usdz
+#include? "Local.xcconfig"
+EXCLUDED_SOURCE_FILE_NAMES = $(inherited) $(CONSOLE_EXCLUDED_RESOURCES)

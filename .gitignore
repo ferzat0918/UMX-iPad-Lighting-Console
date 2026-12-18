@@ -1,0 +1,31 @@
+# Local credentials, device notes and signing identities
+/.local/
+/Local.xcconfig
+*.local.xcconfig
+HomeAssistantLocal.plist
+.env
+.env.*
+*.p12
+*.p8
+*.key
+*.pem
+*.cer
+*.mobileprovision
+*.provisionprofile
+
+# Local venue assets and generated products
+*.usdz
+.DS_Store
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+/DerivedData/
+/build/
+.build/
+*.xcarchive/
+*.xcresult/
+*.ipa
+*.dSYM/
+*.app/
+*.log

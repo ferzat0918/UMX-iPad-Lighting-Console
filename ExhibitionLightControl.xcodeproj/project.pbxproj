@@ -1,0 +1,302 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+/* Begin PBXBuildFile section */
+		9AA91904B0C047C0BCB931F1 /* ExhibitionLightControlApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D453206CBFF4414F81EACEF9 /* ExhibitionLightControlApp.swift */; };
+		B3FD873B48EE47D6A3DD9EA5 /* ConsoleTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33EAA42F99224558A2EC373E /* ConsoleTheme.swift */; };
+		27181C2EC8DD4413AF94B119 /* ConsoleModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = E487DE192A544806BC4E0D79 /* ConsoleModels.swift */; };
+		8672A201D0C3474295344622 /* ConsoleAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9427601A10A454C81123D2D /* ConsoleAPIClient.swift */; };
+		8672A201D0C3474295344699 /* ShowroomGatewayClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9427601A10A454C81123D99 /* ShowroomGatewayClient.swift */; };
+		8B63EF4A62644DBBA4674C50 /* ConsoleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9D170327D854B0182F00B27 /* ConsoleStore.swift */; };
+		F07E1D8AEE3A435B87B0D38B /* SpeechRecognizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 931EC8D5AF6E47A7881AF7E4 /* SpeechRecognizer.swift */; };
+		3DEA34E64F7549B08656FD2F /* MainConsoleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3E6747ABDB84130A5B5BDFB /* MainConsoleView.swift */; };
+		849FB261B421453988A86DAF /* ModulePadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCFB716A3304482CA72075B7 /* ModulePadView.swift */; };
+		B4AED088BB1340F78FA0A1F1 /* ButtonEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D01AD2B27A34AB9960C9BDA /* ButtonEditorSheet.swift */; };
+		EE3C105D03184C6E9B007368 /* AIAssistantView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D6E22B59A724F2FB21D8AA3 /* AIAssistantView.swift */; };
+		5F2F004DACA947A58365D24D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C452319633C74F98B1EA74DB /* SettingsView.swift */; };
+		9476A02B23404FCD9EEE6A8E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B975F8C3B5294834BA7D8B65 /* Assets.xcassets */; };
+		C504D76A6332445496F7E66F /* LANDiscoveryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E395DC84ABD34E90AF4AB08C /* LANDiscoveryService.swift */; };
+		33688E75A2914090B617A8BB /* HardwareDeviceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE27EDE104AE46DE906F3CD6 /* HardwareDeviceView.swift */; };
+		3FE0F3D64EF74E099A1B6D81 /* EngineeringView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE12CE5C05BA4075B8B05DD1 /* EngineeringView.swift */; };
+		3D095BA22C0B4882A937F67F /* UMXColorPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E443257E591F48A49E21A7DC /* UMXColorPickerView.swift */; };
+		31A8B62A0C6840E88BF2AD1B /* HallLive3DView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D24361BADDA54E838C4A15E5 /* HallLive3DView.swift */; };
+		A1B2C3D4E5F60718293A4B5C /* HallModel.usdz in Resources */ = {isa = PBXBuildFile; fileRef = F1E2D3C4B5A69788796A5B4C /* HallModel.usdz */; };
+		AA112233445566778899AA01 /* HomeAssistantService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB112233445566778899BB01 /* HomeAssistantService.swift */; };
+		AA112233445566778899AA02 /* CurtainsControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB112233445566778899BB02 /* CurtainsControlView.swift */; };
+		AA112233445566778899AA04 /* HomeAssistantDiscoverySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB112233445566778899BB04 /* HomeAssistantDiscoverySheet.swift */; };
+		AA112233445566778899AA05 /* ShowroomEffectPreviews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB112233445566778899BB05 /* ShowroomEffectPreviews.swift */; };
+		AA112233445566778899AA03 /* HomeAssistantLocal.plist in Resources */ = {isa = PBXBuildFile; fileRef = BB112233445566778899BB03 /* HomeAssistantLocal.plist */; };
+/* End PBXBuildFile section */
+/* Begin PBXFileReference section */
+		857AF9C93D7145ADA689B0E6 /* ExhibitionLightControl.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ExhibitionLightControl.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D453206CBFF4414F81EACEF9 /* ExhibitionLightControlApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ExhibitionLightControlApp.swift; path = ExhibitionLightControl/ExhibitionLightControlApp.swift; sourceTree = "<group>"; };
+		33EAA42F99224558A2EC373E /* ConsoleTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ConsoleTheme.swift; path = ExhibitionLightControl/Theme/ConsoleTheme.swift; sourceTree = "<group>"; };
+		E487DE192A544806BC4E0D79 /* ConsoleModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ConsoleModels.swift; path = ExhibitionLightControl/Models/ConsoleModels.swift; sourceTree = "<group>"; };
+		B9427601A10A454C81123D2D /* ConsoleAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ConsoleAPIClient.swift; path = ExhibitionLightControl/Services/ConsoleAPIClient.swift; sourceTree = "<group>"; };
+		B9427601A10A454C81123D99 /* ShowroomGatewayClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ShowroomGatewayClient.swift; path = ExhibitionLightControl/Services/ShowroomGatewayClient.swift; sourceTree = "<group>"; };
+		B9D170327D854B0182F00B27 /* ConsoleStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ConsoleStore.swift; path = ExhibitionLightControl/Services/ConsoleStore.swift; sourceTree = "<group>"; };
+		931EC8D5AF6E47A7881AF7E4 /* SpeechRecognizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SpeechRecognizer.swift; path = ExhibitionLightControl/Services/SpeechRecognizer.swift; sourceTree = "<group>"; };
+		E3E6747ABDB84130A5B5BDFB /* MainConsoleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MainConsoleView.swift; path = ExhibitionLightControl/Views/MainConsoleView.swift; sourceTree = "<group>"; };
+		CCFB716A3304482CA72075B7 /* ModulePadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ModulePadView.swift; path = ExhibitionLightControl/Views/ModulePadView.swift; sourceTree = "<group>"; };
+		1D01AD2B27A34AB9960C9BDA /* ButtonEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ButtonEditorSheet.swift; path = ExhibitionLightControl/Views/ButtonEditorSheet.swift; sourceTree = "<group>"; };
+		1D6E22B59A724F2FB21D8AA3 /* AIAssistantView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AIAssistantView.swift; path = ExhibitionLightControl/Views/AIAssistantView.swift; sourceTree = "<group>"; };
+		C452319633C74F98B1EA74DB /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SettingsView.swift; path = ExhibitionLightControl/Views/SettingsView.swift; sourceTree = "<group>"; };
+		B975F8C3B5294834BA7D8B65 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = ExhibitionLightControl/Assets.xcassets; sourceTree = "<group>"; };
+		C94745626CD74D97A66B20B2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = ExhibitionLightControl/Info.plist; sourceTree = "<group>"; };
+		E395DC84ABD34E90AF4AB08C /* LANDiscoveryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LANDiscoveryService.swift; path = ExhibitionLightControl/Services/LANDiscoveryService.swift; sourceTree = "<group>"; };
+		CE27EDE104AE46DE906F3CD6 /* HardwareDeviceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HardwareDeviceView.swift; path = ExhibitionLightControl/Views/HardwareDeviceView.swift; sourceTree = "<group>"; };
+		AE12CE5C05BA4075B8B05DD1 /* EngineeringView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = EngineeringView.swift; path = ExhibitionLightControl/Views/EngineeringView.swift; sourceTree = "<group>"; };
+		E443257E591F48A49E21A7DC /* UMXColorPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = UMXColorPickerView.swift; path = ExhibitionLightControl/Views/UMXColorPickerView.swift; sourceTree = "<group>"; };
+		D24361BADDA54E838C4A15E5 /* HallLive3DView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HallLive3DView.swift; path = ExhibitionLightControl/Views/HallLive3DView.swift; sourceTree = "<group>"; };
+		F1E2D3C4B5A69788796A5B4C /* HallModel.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; name = HallModel.usdz; path = ExhibitionLightControl/HallModel.usdz; sourceTree = "<group>"; };
+		BB112233445566778899BB01 /* HomeAssistantService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HomeAssistantService.swift; path = ExhibitionLightControl/Services/HomeAssistantService.swift; sourceTree = "<group>"; };
+		BB112233445566778899BB02 /* CurtainsControlView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CurtainsControlView.swift; path = ExhibitionLightControl/Views/CurtainsControlView.swift; sourceTree = "<group>"; };
+		BB112233445566778899BB04 /* HomeAssistantDiscoverySheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HomeAssistantDiscoverySheet.swift; path = ExhibitionLightControl/Views/HomeAssistantDiscoverySheet.swift; sourceTree = "<group>"; };
+		BB112233445566778899BB05 /* ShowroomEffectPreviews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ShowroomEffectPreviews.swift; path = ExhibitionLightControl/Views/ShowroomEffectPreviews.swift; sourceTree = "<group>"; };
+		BB112233445566778899BB03 /* HomeAssistantLocal.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = HomeAssistantLocal.plist; path = ExhibitionLightControl/HomeAssistantLocal.plist; sourceTree = "<group>"; };
+		05050E1D5F3D4B8D892530E1 /* Console.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Console.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+/* Begin PBXFrameworksBuildPhase section */
+		3A5E6C79352446F3BC31E709 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+/* Begin PBXGroup section */
+		F05F45607F034BDA8287A378 = {
+			isa = PBXGroup;
+			children = (
+				05050E1D5F3D4B8D892530E1 /* Console.xcconfig */,
+				37CC2B38D1FB4E72B4DA0471 /* ExhibitionLightControl */,
+				A8BD68DB81074C838AB0BBC4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		37CC2B38D1FB4E72B4DA0471 /* ExhibitionLightControl */ = {
+			isa = PBXGroup;
+			children = (
+				D453206CBFF4414F81EACEF9 /* ExhibitionLightControlApp.swift */,
+				33EAA42F99224558A2EC373E /* ConsoleTheme.swift */,
+				E487DE192A544806BC4E0D79 /* ConsoleModels.swift */,
+				B9427601A10A454C81123D2D /* ConsoleAPIClient.swift */,
+				B9427601A10A454C81123D99 /* ShowroomGatewayClient.swift */,
+				B9D170327D854B0182F00B27 /* ConsoleStore.swift */,
+				931EC8D5AF6E47A7881AF7E4 /* SpeechRecognizer.swift */,
+				E395DC84ABD34E90AF4AB08C /* LANDiscoveryService.swift */,
+				E3E6747ABDB84130A5B5BDFB /* MainConsoleView.swift */,
+				CCFB716A3304482CA72075B7 /* ModulePadView.swift */,
+				1D01AD2B27A34AB9960C9BDA /* ButtonEditorSheet.swift */,
+				1D6E22B59A724F2FB21D8AA3 /* AIAssistantView.swift */,
+				C452319633C74F98B1EA74DB /* SettingsView.swift */,
+				AE12CE5C05BA4075B8B05DD1 /* EngineeringView.swift */,
+				E443257E591F48A49E21A7DC /* UMXColorPickerView.swift */,
+				D24361BADDA54E838C4A15E5 /* HallLive3DView.swift */,
+				CE27EDE104AE46DE906F3CD6 /* HardwareDeviceView.swift */,
+				BB112233445566778899BB01 /* HomeAssistantService.swift */,
+				BB112233445566778899BB02 /* CurtainsControlView.swift */,
+				BB112233445566778899BB04 /* HomeAssistantDiscoverySheet.swift */,
+				BB112233445566778899BB05 /* ShowroomEffectPreviews.swift */,
+				BB112233445566778899BB03 /* HomeAssistantLocal.plist */,
+				B975F8C3B5294834BA7D8B65 /* Assets.xcassets */,
+				F1E2D3C4B5A69788796A5B4C /* HallModel.usdz */,
+				C94745626CD74D97A66B20B2 /* Info.plist */,
+			);
+			name = ExhibitionLightControl;
+			sourceTree = "<group>";
+		};
+		A8BD68DB81074C838AB0BBC4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				857AF9C93D7145ADA689B0E6 /* ExhibitionLightControl.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+/* Begin PBXNativeTarget section */
+		CCA1301E5E474DF8801E1BC2 /* ExhibitionLightControl */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EC495D5DDD54476BB42B657B /* Build configuration list for PBXNativeTarget "ExhibitionLightControl" */;
+			buildPhases = (
+				87683FD2E0DE4514AC136BF1 /* Sources */,
+				3A5E6C79352446F3BC31E709 /* Frameworks */,
+				4EC1B6EB939F4D46925E1F2B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ExhibitionLightControl;
+			productName = ExhibitionLightControl;
+			productReference = 857AF9C93D7145ADA689B0E6 /* ExhibitionLightControl.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+/* Begin PBXProject section */
+		FE71E3A330054DABA27F32DE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 30A629BF9DA34F6EA61173E5 /* Build configuration list for PBXProject "ExhibitionLightControl" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh-Hans;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				zh-Hans,
+				Base,
+			);
+			mainGroup = F05F45607F034BDA8287A378;
+			productRefGroup = A8BD68DB81074C838AB0BBC4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CCA1301E5E474DF8801E1BC2 /* ExhibitionLightControl */,
+			);
+		};
+/* End PBXProject section */
+/* Begin PBXResourcesBuildPhase section */
+		4EC1B6EB939F4D46925E1F2B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9476A02B23404FCD9EEE6A8E /* Assets.xcassets in Resources */,
+				A1B2C3D4E5F60718293A4B5C /* HallModel.usdz in Resources */,
+				AA112233445566778899AA03 /* HomeAssistantLocal.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+/* Begin PBXSourcesBuildPhase section */
+		87683FD2E0DE4514AC136BF1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9AA91904B0C047C0BCB931F1 /* ExhibitionLightControlApp.swift in Sources */,
+				B3FD873B48EE47D6A3DD9EA5 /* ConsoleTheme.swift in Sources */,
+				27181C2EC8DD4413AF94B119 /* ConsoleModels.swift in Sources */,
+				8672A201D0C3474295344622 /* ConsoleAPIClient.swift in Sources */,
+				8672A201D0C3474295344699 /* ShowroomGatewayClient.swift in Sources */,
+				8B63EF4A62644DBBA4674C50 /* ConsoleStore.swift in Sources */,
+				F07E1D8AEE3A435B87B0D38B /* SpeechRecognizer.swift in Sources */,
+				C504D76A6332445496F7E66F /* LANDiscoveryService.swift in Sources */,
+				3DEA34E64F7549B08656FD2F /* MainConsoleView.swift in Sources */,
+				849FB261B421453988A86DAF /* ModulePadView.swift in Sources */,
+				B4AED088BB1340F78FA0A1F1 /* ButtonEditorSheet.swift in Sources */,
+				EE3C105D03184C6E9B007368 /* AIAssistantView.swift in Sources */,
+				5F2F004DACA947A58365D24D /* SettingsView.swift in Sources */,
+				3FE0F3D64EF74E099A1B6D81 /* EngineeringView.swift in Sources */,
+				3D095BA22C0B4882A937F67F /* UMXColorPickerView.swift in Sources */,
+				31A8B62A0C6840E88BF2AD1B /* HallLive3DView.swift in Sources */,
+				33688E75A2914090B617A8BB /* HardwareDeviceView.swift in Sources */,
+				AA112233445566778899AA01 /* HomeAssistantService.swift in Sources */,
+				AA112233445566778899AA02 /* CurtainsControlView.swift in Sources */,
+				AA112233445566778899AA04 /* HomeAssistantDiscoverySheet.swift in Sources */,
+				AA112233445566778899AA05 /* ShowroomEffectPreviews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+/* Begin XCBuildConfiguration section */
+		9F0E18BCAB1B4F458E281C5A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+			};
+			name = Debug;
+		};
+		8C7081E4B6E349FD862D32FA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		73570DC137F546E7911508ED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 05050E1D5F3D4B8D892530E1 /* Console.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ExhibitionLightControl/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.stagelink.exhibition.ipad;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		A9A25096C02841D6B46E8E48 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 05050E1D5F3D4B8D892530E1 /* Console.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ExhibitionLightControl/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.stagelink.exhibition.ipad;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+/* Begin XCConfigurationList section */
+		30A629BF9DA34F6EA61173E5 /* Build configuration list for PBXProject "ExhibitionLightControl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9F0E18BCAB1B4F458E281C5A /* Debug */,
+				8C7081E4B6E349FD862D32FA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EC495D5DDD54476BB42B657B /* Build configuration list for PBXNativeTarget "ExhibitionLightControl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				73570DC137F546E7911508ED /* Debug */,
+				A9A25096C02841D6B46E8E48 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FE71E3A330054DABA27F32DE /* Project object */;
+}

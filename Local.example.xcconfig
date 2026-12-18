@@ -1,0 +1,9 @@
+// Copy to Local.xcconfig for this checkout only.
+// Enter hostnames, without schemes or ports. Leave the gateway empty to disable it.
+UMX_CONSOLE_HOST = 127.0.0.1
+UMX_GATEWAY_HOST =
+UMX_FALLBACK_SUBNET =
+
+// To use your own ExhibitionLightControl/HallModel.usdz, uncomment the next line.
+// CONSOLE_EXCLUDED_RESOURCES = HomeAssistantLocal.plist
+// DEVELOPMENT_TEAM = YOUR_TEAM_ID
